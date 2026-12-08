@@ -68,7 +68,6 @@ I'm a **QA Engineer** with **2+ years of experience** (including roles at **Whit
 <div align="center">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
   <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
-  <img src="https://playwright.dev/img/playwright-logo.svg" />
   <img src="https://img.shields.io/badge/Postman_API-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
   <img src="https://img.shields.io/badge/SQL_Validation-00758F?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
